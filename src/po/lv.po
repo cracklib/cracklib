@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: cracklib 2.10.4\n"
 "Report-Msgid-Bugs-To: cracklib-devel@lists.sourceforge.net\n"
 "POT-Creation-Date: 2026-10-28 13:54-0500\n"
-"PO-Revision-Date: 2026-11-21 08:12+0000\n"
+"PO-Revision-Date: 2026-12-03 15:51+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "cracklib/master/lv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: lib/fascist.c:527
 msgid "it is based on your username"
@@ -25,23 +25,23 @@ msgstr "tā ir balstīta uz jūsu lietotājvārdu"
 
 #: lib/fascist.c:587
 msgid "it is based upon your password entry"
-msgstr "tā ir balstīta uz jūsu ierakstu paroļu failā"
+msgstr "tā ir balstīta uz jūsu ierakstu paroļu datnē"
 
 #: lib/fascist.c:604 lib/fascist.c:612
 msgid "it is derived from your password entry"
-msgstr "tā ir atvasināta no jūsu ieraksta paroļu failā"
+msgstr "tā ir atvasināta no jūsu ieraksta paroļu datnē"
 
 #: lib/fascist.c:624
 msgid "it is derivable from your password entry"
-msgstr "to var atvasināt no jūsu ieraksta paroļu failā"
+msgstr "to var atvasināt no jūsu ieraksta paroļu datnē"
 
 #: lib/fascist.c:636
 msgid "it's derivable from your password entry"
-msgstr "to var atvasināt no jūsu ieraksta paroļu failā"
+msgstr "to var atvasināt no jūsu ieraksta paroļu datnē"
 
 #: lib/fascist.c:692
 msgid "you are not registered in the password file"
-msgstr "jūsu konts nav reģistrēts paroļu failā"
+msgstr "jūsu konts nav reģistrēts paroļu datnē"
 
 #: lib/fascist.c:729
 msgid "it is WAY too short"
